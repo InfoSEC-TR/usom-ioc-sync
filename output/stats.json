@@ -1,32 +1,46 @@
 {
-  "last_update_utc": "2026-11-28T17:55:11.228799+00:00",
+  "last_update_utc": "2026-11-28T23:47:41.166762+00:00",
   "per_page": 1000,
   "initial_bootstrap_pages": 5,
   "stop_after_known": 40,
   "state": {
     "ip": 1200002,
-    "domain": 1200222,
+    "domain": 1200260,
     "url": 1193716
   },
   "results": [
     {
       "type": "ip",
-      "error": "ip page=1 alınamadı"
+      "base_name": "usom_ip",
+      "previous_max_id": 1200002,
+      "new_max_id": 1200002,
+      "fetched_records": 0,
+      "new_records": 0,
+      "api_total_count": 16974,
+      "api_page_count": 17,
+      "initial_bootstrap_pages": 5
     },
     {
       "type": "domain",
       "base_name": "usom_domain",
-      "previous_max_id": 1200124,
-      "new_max_id": 1200222,
-      "fetched_records": 49,
-      "new_records": 49,
-      "api_total_count": 482462,
+      "previous_max_id": 1200222,
+      "new_max_id": 1200260,
+      "fetched_records": 19,
+      "new_records": 19,
+      "api_total_count": 482481,
       "api_page_count": 483,
       "initial_bootstrap_pages": 5
     },
     {
       "type": "url",
-      "error": "url page=1 alınamadı"
+      "base_name": "usom_url",
+      "previous_max_id": 1193716,
+      "new_max_id": 1193716,
+      "fetched_records": 0,
+      "new_records": 0,
+      "api_total_count": 6927,
+      "api_page_count": 7,
+      "initial_bootstrap_pages": 5
     }
   ]
 }
