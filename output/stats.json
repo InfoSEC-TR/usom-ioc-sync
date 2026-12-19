@@ -1,21 +1,21 @@
 {
-  "last_update_utc": "2026-12-18T19:52:40.681628+00:00",
+  "last_update_utc": "2026-12-19T00:43:50.753961+00:00",
   "per_page": 1000,
   "initial_bootstrap_pages": 5,
   "stop_after_known": 40,
   "state": {
     "ip": 1213906,
-    "domain": 1213920,
+    "domain": 1213948,
     "url": 1193716
   },
   "results": [
     {
       "type": "ip",
       "base_name": "usom_ip",
-      "previous_max_id": 1213190,
+      "previous_max_id": 1213906,
       "new_max_id": 1213906,
-      "fetched_records": 66,
-      "new_records": 66,
+      "fetched_records": 0,
+      "new_records": 0,
       "api_total_count": 19171,
       "api_page_count": 20,
       "initial_bootstrap_pages": 5
@@ -23,11 +23,11 @@
     {
       "type": "domain",
       "base_name": "usom_domain",
-      "previous_max_id": 1213188,
-      "new_max_id": 1213920,
-      "fetched_records": 253,
-      "new_records": 253,
-      "api_total_count": 486708,
+      "previous_max_id": 1213920,
+      "new_max_id": 1213948,
+      "fetched_records": 14,
+      "new_records": 14,
+      "api_total_count": 486722,
       "api_page_count": 487,
       "initial_bootstrap_pages": 5
     },
