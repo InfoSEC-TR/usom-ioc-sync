@@ -3401,6 +3401,7 @@ aktuelcebinde.com
 aktuelcebindecom.com
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -5166,6 +5167,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -7536,6 +7538,7 @@ bvxv68yu.free.tryportwarp.cc
 bx3i7e.info
 bxfh.tzcdq.cn
 bxivo.quest
+bybit-beta.vercel.app
 byebyeeee.click
 byedubaicenter.duckdns.org
 byfedogano.space
@@ -8417,6 +8420,7 @@ ciceksepetci.com
 ciceksepeti.store
 ciceksepetin.net
 ciceksepetin.org
+cifcidenhalka.theworkpc.com
 cigifugeredese-piloaisada.lol
 cigsafe.click
 cikcikpnlcikkkkkkkkkkkk.myonlineportal.ch
@@ -20549,6 +20553,8 @@ kockurumsal.rent
 kocotofilo.net
 kocotomobil.com
 kocotomonlineodeme.com
+kocotorent.com
+kocotorentcars.com
 kocotorezervasyon.com
 kocotorezervasyon.net
 kocrental.com
@@ -26042,6 +26048,7 @@ online-sepetin-siparis-55.sbs
 online-sepetin-siparis-65.sbs
 online-sepetiniz-guvende-15.sbs
 online-sepetiniz-guvende-25.sbs
+online-sepetiniz-guvende-35.sbs
 online-shop-bireysel-tr.site
 online-shoptrx.online
 online-siparis-mobilde-tr.online
@@ -29460,6 +29467,7 @@ rndevcldm.cfd
 rndevualsmdi.cfd
 rndevuhizmtlerim.com
 rndevuhzmmtlerim.com
+rndevutvturkk.com
 rndevuuhzmtleriim.com
 rndevuuhzmtlerim.com
 rndevvuhzmtlerimm.com
@@ -30381,6 +30389,7 @@ sahibinden.ilan-mobilder.com
 sahibinden.ilan-sepetimde.com
 sahibinden.ilan-siparishizmetleri.shop
 sahibinden.ilan-siparishzmetleri.sbs
+sahibinden.ilan-webde.com
 sahibinden.ilanda-sepetim-1099.com
 sahibinden.ilanim-onay-762212.com
 sahibinden.ile-isleminiz.com.tr
@@ -35385,6 +35394,8 @@ trendyol.online-alisveris-onayin89.sbs
 trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-sepetin-siparis-25.sbs
 trendyol.online-sepetin-siparis-35.sbs
+trendyol.online-sepetiniz-guvende-15.sbs
+trendyol.online-sepetiniz-guvende-25.sbs
 trendyol.order38131.shop
 trendyol.s.tr-param-guvende.link
 trendyol.satis-guvendesahibinden.online
@@ -37051,6 +37062,7 @@ vestel-ai.net
 vestelbayileri.com
 vestelkurumsal.com
 veterete-sedertete.lol
+vewatys.opik.net
 vexalorin.shop
 vexalotri.sbs
 vexaluniqo.gifts
